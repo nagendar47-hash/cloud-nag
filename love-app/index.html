@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love for Sirisha</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+        }
+
+        p {
+            font-size: 1.3em;
+            max-width: 700px;
+            margin: 20px auto;
+            line-height: 1.6;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: heartbeat 1s infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 1.1em;
+        }
+
+        button {
+            background: white;
+            color: #ff4e7a;
+            border: none;
+            padding: 12px 20px;
+            font-size: 1em;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #ffe6ec;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>❤️ My Love for Sirisha ❤️</h1>
+
+    <p>
+        Dear Sirisha, <br><br>
+        These 4 years with you have been the most beautiful journey of my life.  
+        Every moment, every smile, every memory we created together means everything to me.  
+        You are not just my wife, you are my best friend, my strength, and my happiness.
+    </p>
+
+    <p>
+        No matter what life brings, I promise to stand by you, support you, and love you endlessly.  
+        Thank you for being the amazing person you are. I am truly lucky to have you.
+    </p>
+
+    <div class="heart">❤️</div>
+
+    <button onclick="showMessage()">Click for a Surprise</button>
+
+    <p id="message"></p>
+
+    <div class="footer">
+        Forever Yours, <br>
+        ❤️ Your Loving Husband ❤️
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+        "I Love You Sirisha 💖 Forever & Always!";
+}
+</script>
+
+</body>
+</html>

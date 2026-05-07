@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Ruhanshi 🎉</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', cursive;
+    height: 100vh;
+    overflow: hidden;
+
+    /* Peacock background */
+    background: url('https://images.unsplash.com/photo-1595433707802-43b6a39fbe6c') no-repeat center center/cover;
+}
+
+/* Dark overlay for readability */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(0,100,150,0.4));
+}
+
+/* 3D container */
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3D Card */
+.card {
+    width: 360px;
+    height: 520px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    text-align: center;
+    padding: 20px;
+    color: white;
+
+    transform-style: preserve-3d;
+    transition: transform 0.2s ease;
+}
+
+/* Glow effect */
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, cyan, purple, pink);
+    z-index: -1;
+    filter: blur(20px);
+}
+
+/* Title */
+h1 {
+    font-size: 26px;
+    color: #ffccff;
+}
+
+/* Cake */
+.cake {
+    position: relative;
+    width: 160px;
+    height: 120px;
+    background: #ff69b4;
+    margin: 40px auto;
+    border-radius: 10px;
+    transform: translateZ(40px);
+}
+
+/* Layer */
+.cake:before {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 40px;
+    background: #ff1493;
+    top: -40px;
+    border-radius: 10px;
+}
+
+/* Candle */
+.candle {
+    width: 10px;
+    height: 30px;
+    background: yellow;
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Flame */
+.flame {
+    width: 10px;
+    height: 10px;
+    background: orange;
+    border-radius: 50%;
+    position: absolute;
+    top: -10px;
+    animation: flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: scale(1); }
+    to { transform: scale(1.4); }
+}
+
+/* Message */
+.message {
+    font-size: 18px;
+    margin-top: 20px;
+    line-height: 1.6;
+    transform: translateZ(30px);
+}
+
+/* Floating particles */
+.particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: cyan;
+    border-radius: 50%;
+    animation: floatUp 5s infinite linear;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-800px); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+    <div class="card" id="card">
+        <h1>🎉 Happy Birthday Ruhanshi 🎉</h1>
+
+        <div class="cake">
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+        </div>
+
+        <div class="message">
+            Wish you Happy Birthday Ruhanshi 💖<br>
+            Our little princess 👑<br>
+            Cuteness overloaded 🥰<br>
+            God bless you always ✨
+        </div>
+    </div>
+</div>
+
+<!-- Particles -->
+<script>
+for(let i=0;i<30;i++){
+    let p=document.createElement("div");
+    p.className="particle";
+    p.style.left=Math.random()*100+"%";
+    p.style.bottom="0px";
+    p.style.animationDuration=(3+Math.random()*3)+"s";
+    document.body.appendChild(p);
+}
+
+/* 3D mouse tilt */
+const card = document.getElementById('card');
+
+document.addEventListener('mousemove', (e) => {
+    let x = (window.innerWidth / 2 - e.pageX) / 20;
+    let y = (window.innerHeight / 2 - e.pageY) / 20;
+    card.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Dad</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff7eb3, #ff758c, #42a5f5);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 50px;
+        }
+
+        h1 {
+            font-size: 50px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h2 {
+            font-size: 30px;
+            margin-top: 20px;
+            animation: slideUp 2s ease-in-out;
+        }
+
+        p {
+            font-size: 20px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: #ffeb3b;
+            font-weight: bold;
+        }
+
+        .heart {
+            font-size: 60px;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: #ffeb3b;
+            color: black;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: white;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+
+        <h1>Nagendra Babu</h1>
+
+        <h2>For My Dad</h2>
+
+        <p>
+            My dear Dad,<br><br>
+            You have made <span class="highlight">so many sacrifices</span> for me.<br>
+            Your love, your hard work, and your strength built my life.
+        </p>
+
+        <p>
+            This month is not just another time...<br>
+            It is my <span class="highlight">STRONG COMEBACK</span>.
+        </p>
+
+        <h2>
+            "My comeback will be <span class="highlight">bigger and better</span> — just for you, Dad."
+        </h2>
+
+        <button onclick="showMessage()">Click for a Surprise</button>
+
+        <p id="message" style="display:none; margin-top:20px;">
+            I will make you proud, Dad. This is my promise ❤️
+        </p>
+
+        <footer>
+            With Love ❤️ — Your Son
+        </footer>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
